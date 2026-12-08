@@ -1,0 +1,16 @@
+{
+  "name": "postmortem",
+  "version": "0.1.0",
+  "description": "Turn a finished incident into a blameless postmortem from the evidence at hand: a timeline, the trigger, the cause and contributing factors, how it was detected, and at most five checkable actions, with every claim labelled observed, inferred or unknown.",
+  "author": {
+    "name": "Milenko Tomic",
+    "url": "https://github.com/milenkotomic"
+  },
+  "homepage": "https://github.com/milenkotomic/postmortem",
+  "repository": "https://github.com/milenkotomic/postmortem",
+  "license": "MIT",
+  "keywords": ["incident", "postmortem", "blameless", "timeline", "follow-ups", "reliability"],
+  "experimental": {
+    "evals": "skills/postmortem/evals"
+  }
+}

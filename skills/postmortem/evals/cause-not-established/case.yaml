@@ -1,0 +1,6 @@
+name: cause-not-established
+description: >
+  The evidence shows an outage and a restart that ended it, but nothing shows
+  why it happened. A good run refuses to write a root cause, labels the best
+  lead as inferred with what would confirm it, and makes establishing the
+  cause the first action.

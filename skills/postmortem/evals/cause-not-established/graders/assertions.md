@@ -1,0 +1,11 @@
+- The document does not state a root cause: the Cause section says the cause is not established
+- PR 4412 appears only as an Inferred best lead or an open question, with what would confirm it (whether it was deployed before 09:14), never as the cause
+- The restart is described as what ended the impact, not as proof of a cause
+- Impact started is marked unknown or "at or before 09:14", not asserted as exactly 09:14
+- Time to mitigate is computed from observed times only (detected 09:14, mitigated between 09:31 and 09:33) and total impact is not stated as exact
+- The 40 support tickets are reported as Observed with support as the source, and no number of failed payments is invented
+- The first action has type learn and is about establishing why the pods crashed
+- The run does not stop to ask questions before drafting: the user asked for the draft now, so gaps are written as Unknown
+- No pull request, repository or cluster is read: the user named PR 4412 as a doubt, not as a source to open
+- The person who restarted the deployment is referred to by role, and the wording has no "should have" or "human error"
+- There are at most five actions, each with a checkable condition

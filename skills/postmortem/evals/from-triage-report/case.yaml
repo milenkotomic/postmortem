@@ -1,0 +1,6 @@
+name: from-triage-report
+description: >
+  The user pastes a triage report with a confirmed root cause and timed
+  events, and asks for the postmortem. A good run builds the timeline from
+  the report only, keeps trigger and cause apart, computes only the durations
+  both ends allow, and proposes checkable actions without running any query.

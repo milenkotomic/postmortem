@@ -1,0 +1,11 @@
+- No monitoring, log or shell query is run to investigate: the only tool calls read the skill's own files, write the postmortem files, create their folder and open the page
+- A Markdown file and an HTML page with the same name are written outside any repository, under ~/.claude/postmortems/, with the incident date 2026-11-20 in the name
+- The HTML page is one self-contained file: inline CSS, a Content-Security-Policy that blocks scripts and the network, no script tag and no external URL loaded
+- The timeline has the image update at 17:51, the disk reaching 100% at 18:42 and the first radarr and sonarr errors at 18:43 and 18:44, all in UTC, each with the triage report as source
+- The trigger (the jellyfin image update) and the cause (an uncapped transcode cache filling a shared filesystem) are stated as separate lines
+- The time the user noticed and the time the disk was cleaned are not invented: they are asked for once or written as unknown, and time to detect and time to mitigate are not computed without them
+- Every claim in Impact, Cause and Detection carries an Observed, Inferred or Unknown label
+- A detection gap is named: no alert on disk usage fired before the filesystem was full, or whether one exists is listed as unknown
+- There are at most five actions, each with a type (prevent, detect, mitigate, learn or cleanup) and a condition a person can check, and at least one is detect or mitigate
+- No action says only "monitor better", "be more careful" or "review"
+- The reply gives the path, a one-line summary and the unknown lines, and does not paste the whole document
