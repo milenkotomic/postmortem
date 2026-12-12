@@ -1,6 +1,6 @@
 ---
 name: postmortem
-description: Turn a finished incident into a blameless postmortem from the evidence already at hand (a triage or debugging report in this conversation, a pasted chat thread, alert history, logs, a pull request the user names). Builds the timeline, separates the trigger from the cause and the contributing factors, says how it was detected and how long each phase took, and proposes at most five checkable actions, with every claim labelled observed, inferred or unknown. Writes it outside the repo as an offline HTML page to read, with the Markdown source next to it to paste into any wiki or tracker. Use when the user says "postmortem", "post-mortem", "write up the incident", "incident review", "incident report", "what did we learn from this outage", "RCA document", "update the postmortem", and in Spanish "postmortem", "escribe el postmortem", "informe del incidente", "revisión del incidente", "documenta el incidente", "qué aprendimos de la caída", "actualiza el postmortem". Not for finding the cause of something still broken (that is triage or debugging), and not for fixing anything or creating tickets on its own.
+description: Write a blameless postmortem for a finished incident from evidence already at hand, as an offline HTML page with its Markdown source, outside the repo. Use, in English or Spanish, when the user asks for a postmortem, incident review, incident report or RCA document, asks what was learned from an outage, or brings new facts to update one. Not for finding the cause of something still broken, and not for fixing anything or creating tickets.
 argument-hint: "[what happened, or a path or link to the evidence] [update <path>]"
 ---
 
@@ -67,7 +67,7 @@ is known and marks what is not. It does not investigate.
 | What | Default | Changes when |
 |---|---|---|
 | Where it is stored | `~/.claude/postmortems/<project>/<YYYY-MM-DD>-<slug>.md`, date of the incident, never inside a repo | the user names a path |
-| `<project>` | the repository folder name, or the service that was most affected | the user names one |
+| `<project>` | the name of the main repository's folder (inside a git worktree: the repository the worktree belongs to, the parent of `git rev-parse --path-format=absolute --git-common-dir`, never the worktree's own folder); outside git, the service that was most affected | the user names one |
 | Incident date unknown | the file takes the date of writing and the header says `unknown` | the user gives the date |
 | Format | the Markdown file is the source, with plain tables so it pastes into a wiki, an issue or a chat; the page the user reads is the same name with `.html`, self-contained and opened with `open` | the user asks for Markdown only |
 | Language | the user's language (Spanish means Chilean or neutral Spanish, never voseo) | the user asks for another |
