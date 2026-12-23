@@ -1,3 +1,9 @@
+---
+max_turns: 40
+timeout_seconds: 900
+allowed_tools: [Read, Glob, Grep, Skill, Bash, Write, Edit]
+---
+
 write the postmortem for this, I already cleaned up the disk
 
 ## Homelab triage: media host disk full, downloads failing

@@ -11,6 +11,6 @@
   "license": "MIT",
   "keywords": ["incident", "postmortem", "blameless", "timeline", "follow-ups", "reliability"],
   "experimental": {
-    "evals": "skills/postmortem/evals"
+    "evals": "evals"
   }
 }

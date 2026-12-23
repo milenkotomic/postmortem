@@ -1,3 +1,4 @@
+schema_version: "1.1"
 name: cause-not-established
 description: >
   The evidence shows an outage and a restart that ended it, but nothing shows

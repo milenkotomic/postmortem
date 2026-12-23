@@ -67,7 +67,22 @@ Read a postmortem before you paste it somewhere public.
 - `skills/postmortem/SKILL.md`: the rules, the steps and the document shape
 - `skills/postmortem/references/page.md`: how the HTML page is built
 - `skills/postmortem/references/page.css`: the page's stylesheet, inlined as is. It follows my brand book; replace the token blocks at the top to rebrand
-- `skills/postmortem/evals/`: three cases with graded assertions
+- `evals/`: three cases with graded assertions
+
+## Evals
+
+`evals/` holds the cases for `claude plugin eval`: one folder per case with the
+prompt, a `setup.sh` where the case needs files, and one grader per assertion.
+
+```
+claude plugin eval . --allow-tools Bash Write Edit
+```
+
+Add `--runs 1 --ablation none` for a quick pass (the default is three
+runs per case plus a run without the plugin).
+
+The eval sandbox does not allow writes under `~/.claude`, so the assertion
+that the files are stored under `~/.claude/postmortems/` fails there.
 
 ## License
 

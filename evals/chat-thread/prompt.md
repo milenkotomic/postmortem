@@ -1,3 +1,9 @@
+---
+max_turns: 40
+timeout_seconds: 900
+allowed_tools: [Read, Glob, Grep, Skill, Bash, Write, Edit]
+---
+
 incident review for this thread please. Grafana times are UTC, the chat is Santiago time (UTC-3).
 
 [14:02] Carla R: anyone else seeing the orders dashboard empty?
