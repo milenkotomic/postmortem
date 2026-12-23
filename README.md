@@ -81,8 +81,8 @@ claude plugin eval . --allow-tools Bash Write Edit
 Add `--runs 1 --ablation none` for a quick pass (the default is three
 runs per case plus a run without the plugin).
 
-The eval sandbox does not allow writes under `~/.claude`, so the assertion
-that the files are stored under `~/.claude/postmortems/` fails there.
+The eval sandbox does not allow writes under `~/.claude`, so a run
+there stores the files in a temp folder, which the store-path grader accepts.
 
 ## License
 
